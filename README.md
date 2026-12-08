@@ -1,4 +1,4 @@
-# One-Modal-For-ALL-Buttons-2 (Modal Window)
+# Shared Modal Window (JavaScript)
 
 This is a simple JavaScript UI component that creates a modal window that can be triggered by clicking any of three buttons. The modal window includes a close button, and can also be closed by clicking outside of the window or by pressing the 'Escape' key on the keyboard. The modal window is built using HTML, CSS, and JavaScript.
 
